@@ -1,0 +1,7 @@
+# Root ignores (assessment repo)
+.DS_Store
+
+# User requested: keep docs locally but do NOT commit them
+docs/
+
+
